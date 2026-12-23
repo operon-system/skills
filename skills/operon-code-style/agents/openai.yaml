@@ -1,0 +1,6 @@
+interface:
+  display_name: "Operon Code Style"
+  short_description: "Tool-enforced formatting, linting, and naming rules for Rust, Vue, Medusa, and SQL."
+  default_prompt: "Use $operon-code-style to format and lint these changes against operon-system repository configs."
+policy:
+  allow_implicit_invocation: true

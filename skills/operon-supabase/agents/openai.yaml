@@ -1,0 +1,6 @@
+interface:
+  display_name: "Operon Supabase"
+  short_description: "Idempotent migrations, RLS, and Deno Edge Functions for non-core web apps."
+  default_prompt: "Use $operon-supabase to write or review Supabase migrations, RLS, or Edge Functions."
+policy:
+  allow_implicit_invocation: true

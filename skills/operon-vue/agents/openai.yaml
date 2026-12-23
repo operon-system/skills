@@ -1,0 +1,6 @@
+interface:
+  display_name: "Operon Vue"
+  short_description: "Vue 3, Shadcn UI, kernel/micro-app architecture, and checks for operon console."
+  default_prompt: "Use $operon-vue to build or review micro-apps and packages in operon-system/console."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Operon"
+  short_description: "Install and operate opn CLI, local gateway, workspaces, secrets, and MCP."
+  default_prompt: "Use $operon to inspect the local gateway, workspaces, secrets, or MCP tools."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Operon Medusa"
+  short_description: "Medusa v2.25 workflows, routes, modules, migrations, and lint rules."
+  default_prompt: "Use $operon-medusa to build or review backend and storefront features in operon-store."
+policy:
+  allow_implicit_invocation: true

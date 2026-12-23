@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "operon-skills",
+  "version": "0.1.0",
+  "description": "Official first-party AI agent skills for the operon-system ecosystem covering engineering standards, core stack runtimes, and product playbooks.",
+  "author": {
+    "name": "Operon System",
+    "url": "https://github.com/operon-system"
+  },
+  "homepage": "https://github.com/operon-system/skills",
+  "repository": "https://github.com/operon-system/skills",
+  "license": "MIT",
+  "keywords": [
+    "operon",
+    "skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor",
+    "rust",
+    "tauri",
+    "vue",
+    "medusa",
+    "supabase",
+    "cloudflare"
+  ]
+}

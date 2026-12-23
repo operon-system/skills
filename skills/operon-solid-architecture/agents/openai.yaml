@@ -1,0 +1,6 @@
+interface:
+  display_name: "Operon SOLID Architecture"
+  short_description: "SOLID principles, layer boundaries, YAGNI, and two-axis review for operon-system."
+  default_prompt: "Use $operon-solid-architecture to design or review module boundaries and SOLID adherence."
+policy:
+  allow_implicit_invocation: true

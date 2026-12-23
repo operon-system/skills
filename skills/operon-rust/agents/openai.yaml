@@ -1,0 +1,6 @@
+interface:
+  display_name: "Operon Rust"
+  short_description: "Rust 2024, Axum 0.8, Clap 4, SQLite, and local-only patterns for operon."
+  default_prompt: "Use $operon-rust to implement or review changes in crates/cli or crates/browser."
+policy:
+  allow_implicit_invocation: true

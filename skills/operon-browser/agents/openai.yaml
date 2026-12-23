@@ -1,0 +1,6 @@
+interface:
+  display_name: "Operon Browser"
+  short_description: "Anti-detect Chromium profiles, proxies, cookies, window sync, and CDP via MCP/CLI."
+  default_prompt: "Use $operon-browser to manage isolated browser profiles, sessions, or CDP actions."
+policy:
+  allow_implicit_invocation: true

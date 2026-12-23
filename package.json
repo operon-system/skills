@@ -1,0 +1,53 @@
+{
+  "name": "@operon-system/skills",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Official first-party AI agent skills for the operon-system ecosystem.",
+  "author": "Operon System",
+  "license": "MIT",
+  "homepage": "https://github.com/operon-system/skills#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/operon-system/skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/operon-system/skills/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "operon",
+    "operon-system",
+    "rust",
+    "tauri",
+    "vue",
+    "medusa",
+    "supabase",
+    "cloudflare",
+    "solid",
+    "claude-code",
+    "codex",
+    "cursor",
+    "antigravity"
+  ],
+  "packageManager": "pnpm@11.16.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "files": [
+    "skills",
+    "plugin.json"
+  ],
+  "scripts": {
+    "gen": "tsx scripts/gen.ts",
+    "validate": "tsx scripts/validate.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx scripts/test.ts",
+    "check": "pnpm typecheck && pnpm validate && pnpm gen -- --check && pnpm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "yaml": "^2.7.1"
+  }
+}

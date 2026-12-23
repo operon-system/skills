@@ -1,0 +1,6 @@
+interface:
+  display_name: "Operon Cloudflare"
+  short_description: "Cloudflare Workers, Pages Functions, D1, R2, and KV for storage and hooks."
+  default_prompt: "Use $operon-cloudflare to update or review storage or workers/hooks code."
+policy:
+  allow_implicit_invocation: true

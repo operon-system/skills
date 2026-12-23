@@ -1,0 +1,6 @@
+interface:
+  display_name: "Operon Tauri"
+  short_description: "Tauri v2 desktop shell, ACL capabilities, plugins, and gateway lifecycle."
+  default_prompt: "Use $operon-tauri to edit or review console/apps/workbench/src-tauri."
+policy:
+  allow_implicit_invocation: true
